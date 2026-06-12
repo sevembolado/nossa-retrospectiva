@@ -1,0 +1,6 @@
+{
+  "name": "Nossa Retrospectiva de Amor",
+  "description": "Uma linda e emocionante homenagem de Dia dos Namorados com retrospectiva, fotos, tempo juntos em tempo real, cartas e momentos inesquecíveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
